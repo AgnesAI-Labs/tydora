@@ -1,0 +1,8 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "phase": "initializing",
+  "packageName": "tydora",
+  "canonicalId": "npm:tydora@0.3.7",
+  "sourceDigest": "sha256:17de22caee0300f24eed734e6b96b7ef0310b5657eea64f45987a50147df6e47",
+  "candidateDigest": "sha256:2b85aa7835065d712457c790fc89b31edd37673010c24a2ff6d803628b70e33c"
+}
