@@ -1,0 +1,67 @@
+{
+  "name": "tydora",
+  "version": "0.3.7",
+  "description": "Tydora Markdown vault tools for AGH: notebook overview, note listing and reading, full-text search, and atomic create / replace / write / trash operations on plain Markdown files.",
+  "keywords": [
+    "agnes-plugin",
+    "tydora",
+    "markdown",
+    "notes",
+    "vault",
+    "knowledge-base"
+  ],
+  "type": "module",
+  "license": "Apache-2.0",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "src/",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=24.10"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Tydora vault",
+          "summary": "把 Tydora 的 Markdown 知识库接入 AGH：读取、检索、创建、替换、覆盖与移入回收站，全部作用于工作区的纯 Markdown 文件。",
+          "description": "Tydora 是一个 Markdown 编辑器，其 CLI/MCP 契约把 vault 暴露为 notebook、note 与全文检索。本插件在 Node 中复刻该 vault 契约：tydora_vault_overview / tydora_list_notes / tydora_read_note / tydora_search_notes 只读，tydora_create_note / tydora_replace_in_note / tydora_write_note / tydora_delete_note 写入（原子写、唯一匹配、移入 .tydora-trash），另附 tydora-vault 技能说明约定。",
+          "locales": {
+            "en": {
+              "displayName": "Tydora vault",
+              "summary": "Tydora Markdown vault tools for AGH: notebook overview, note listing and reading, full-text search, and atomic create / replace / write / trash operations on plain Markdown files.",
+              "description": "Tydora is a Markdown editor whose CLI/MCP contract exposes a vault as notebooks, notes and full-text search. This plugin ports that vault contract to Node: tydora_vault_overview / tydora_list_notes / tydora_read_note / tydora_search_notes are read-only, while tydora_create_note / tydora_replace_in_note / tydora_write_note / tydora_delete_note write with atomic replacement, exact-match enforcement and a .tydora-trash recycle directory. A tydora-vault skill documents the conventions."
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "Tydora vault",
+      "summary": "把 Tydora 的 Markdown 知识库接入 AGH：读取、检索、创建、替换、覆盖与移入回收站，全部作用于工作区的纯 Markdown 文件。",
+      "description": "Tydora 是一个 Markdown 编辑器，其 CLI/MCP 契约把 vault 暴露为 notebook、note 与全文检索。本插件在 Node 中复刻该 vault 契约：tydora_vault_overview / tydora_list_notes / tydora_read_note / tydora_search_notes 只读，tydora_create_note / tydora_replace_in_note / tydora_write_note / tydora_delete_note 写入（原子写、唯一匹配、移入 .tydora-trash），另附 tydora-vault 技能说明约定。",
+      "locales": {
+        "en": {
+          "displayName": "Tydora vault",
+          "summary": "Tydora Markdown vault tools for AGH: notebook overview, note listing and reading, full-text search, and atomic create / replace / write / trash operations on plain Markdown files.",
+          "description": "Tydora is a Markdown editor whose CLI/MCP contract exposes a vault as notebooks, notes and full-text search. This plugin ports that vault contract to Node: tydora_vault_overview / tydora_list_notes / tydora_read_note / tydora_search_notes are read-only, while tydora_create_note / tydora_replace_in_note / tydora_write_note / tydora_delete_note write with atomic replacement, exact-match enforcement and a .tydora-trash recycle directory. A tydora-vault skill documents the conventions."
+        }
+      }
+    }
+  }
+}
